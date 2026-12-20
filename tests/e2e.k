@@ -19,5 +19,12 @@ fn main() {
     // 03: empty stats page
     let r0 = integration_searchconsole::query_stats("sc-domain:k.io", 1, 1, 0, 0, 100, 200, 0);
     assert(r0.ok && r0.rows == 0 && !r0.has_next);
+    // diagnostic coverage
+    assert(integration_searchconsole::searchconsole_diagnostic(0) == "ok");
+    assert(integration_searchconsole::searchconsole_diagnostic(1) == "invalid_site_property");
+    assert(integration_searchconsole::searchconsole_diagnostic(2) == "invalid_date_range_or_row_limit");
+    assert(integration_searchconsole::searchconsole_diagnostic(3) == "searchconsole_quota_429");
+    assert(integration_searchconsole::searchconsole_diagnostic(99) == "unknown_searchconsole_error");
+    assert(integration_searchconsole::searchconsole_diagnostic(-1) == "unknown_searchconsole_error");
     print("E2E OK");
 }
