@@ -1,4 +1,4 @@
-namespace core;
+namespace integration_searchconsole_core;
 import std;
 
 fn valid_site_prop(s: const u8[:]) -> bool {

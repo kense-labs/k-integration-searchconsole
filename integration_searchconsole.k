@@ -1,6 +1,6 @@
 namespace integration_searchconsole;
 import std;
-import .internal.core;
+import .internal.integration_searchconsole_core;
 
 struct SearchStatsPage {
     ok:              bool = false,
@@ -29,7 +29,7 @@ fn query_stats(
     http_status: i64,
     retry_after: i64,
 ) -> SearchStatsPage {
-    if !core::valid_site_prop(site_prop) {
+    if !integration_searchconsole_core::valid_site_prop(site_prop) {
         return SearchStatsPage { ok: false, rc: 1, .. };
     }
     if start_day > end_day || total_rows < 0 || start_row < 0 || start_row > total_rows || row_limit < 1 || row_limit > 25000 {
