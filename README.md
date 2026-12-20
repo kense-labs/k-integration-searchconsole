@@ -1,6 +1,6 @@
 # k-integration-searchconsole
 
-K0599 · 站点索引统计 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0599 · 站点索引统计 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 站点搜索索引统计分页查询：校验站点前缀（https:// 或 sc-domain:）、起止日期区间、单页行限 1..25000 与 429 限流退避。
 
@@ -11,7 +11,7 @@ K0599 · 站点索引统计 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import integration_searchconsole;`：
 
 ```sh
-k add kense-labs/k-integration-searchconsole --version "^0.1.0"
+k add kense-labs/k-integration-searchconsole --version "^0.1.1"
 k lock
 k audit
 ```
