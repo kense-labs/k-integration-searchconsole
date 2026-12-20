@@ -1,0 +1,8 @@
+{
+  "scope": "站点搜索索引统计分页查询：校验站点前缀（https:// 或 sc-domain:）、起止日期区间、单页行限 1..25000 与 429 限流退避。",
+  "domain": "站点属性格式、日期起止顺序、row_limit 边界及 429 限流状态组合。",
+  "mutant": [
+    "row_limit < 1 || row_limit > 25000",
+    "row_limit < 1 || row_limit > 25001"
+  ]
+}
