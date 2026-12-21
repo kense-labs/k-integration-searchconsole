@@ -11,7 +11,7 @@ struct SearchStatsPage {
     retry_after_sec: i64  = 0,
 }
 
-fn searchconsole_diagnostic(rc: i64) -> const u8[:] {
+inline fn searchconsole_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_site_property"; }
     if rc == 2 { return "invalid_date_range_or_row_limit"; }
@@ -19,7 +19,7 @@ fn searchconsole_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_searchconsole_error";
 }
 
-fn query_stats(
+inline fn query_stats(
     site_prop:   const u8[:],
     start_day:   i64,
     end_day:     i64,
